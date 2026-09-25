@@ -294,6 +294,9 @@ scholar:
   details_link: Details
 
   query: "@*"
+  # Publication dates determine order, with latest-revision dates where specified.
+  sort_by: sort_date
+  order: descending
   group_by: year
   group_order: descending
 
@@ -327,6 +330,7 @@ filtered_bibtex_keywords:
     preview,
     selected,
     slides,
+    sort_date,
     supp,
     video,
     website,

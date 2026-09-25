@@ -1,45 +1,67 @@
 ---
 ---
 
+@article{deepseekai2026deepseekv41flash,
+  title={DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression},
+  author={{DeepSeek-AI}},
+  journal={arXiv preprint arXiv:2609.19969},
+  year={2026},
+  abbr={Preprint},
+  sort_date={2026-09-17},
+  google_scholar_id={0EnyYjriUFMC},
+  html={https://arxiv.org/abs/2609.19969},
+  pdf={https://arxiv.org/pdf/2609.19969},
+  website={https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash},
+  selected={true}
+}
+
 @inproceedings{wu2026gda,
+  sort_date={2026-04-02},
   title={A Generalized Geometric Theoretical Framework of Centroid Discriminant Analysis for Linear Classification of Multi-dimensional Data},
-  author={Wu, Yue and Zhao, Jialin and Cannistraci^, Carlo Vittorio},
+  author={Wu, Yue and Zhao, Jialin and Cannistraci, Carlo Vittorio},
   booktitle={The Fourteenth International Conference on Learning Representations},
   year={2026},
   abbr={ICLR'26},
   pdf={https://openreview.net/pdf?id=bp9DOHb1mk},
   code={https://github.com/biomedical-cybernetics/Centroid_discriminant_Analysis},
   abstract={With the advent of the neural network era, traditional machine learning methods have increasingly been overshadowed. Nevertheless, continuing research on the role of geometry for learning in data science is crucial to envision and understand new principles behind the design of efficient machine learning. Linear classifiers are favored in certain tasks due to their reduced susceptibility to overfitting and their ability to provide interpretable decision boundaries. However, achieving both scalability and high predictive performance in linear classification remains a persistent challenge. Here, we propose a theoretical framework named geometric discriminant analysis (GDA). GDA includes the family of linear classifiers that can be expressed as a function of a centroid discriminant basis (CDB0) - the connection line between two centroids - adjusted by geometric corrections under different constraints. We demonstrate that linear discriminant analysis (LDA) is a subcase of the GDA theoretical framework, and we show its convergence to CDB0 under certain conditions. Then, based on the GDA framework, we propose an efficient linear classifier named centroid discriminant analysis (CDA) which is defined as a special case of GDA under a 2D plane geometric constraint. CDA training is initialized starting from CDB0 and involves the iterative calculation of new adjusted centroid discriminant lines whose optimal rotations on the associated 2D planes are searched via Bayesian optimization. CDA has good scalability (quadratic time complexity) which is lower than LDA and support vector machine (SVM) (cubic complexity). Results on 27 real datasets across classification tasks of standard images, medical images and chemical properties, offer empirical evidence that CDA outperforms other linear methods such as LDA, SVM and logistic regression (LR) in terms of scalability, performance and stability. Furthermore, we show that linear CDA can be generalized to nonlinear CDA via kernel method, demonstrating improvements on the linear version with tests on three challenging datasets of images and chemical data. GDA's general validity as a new theoretical framework may inspire the design of new classifiers under the definition of different geometric constraints, paving the way towards a deeper understanding of the role of geometry in learning from data.},
-  html={https://iclr.cc/virtual/2026/poster/10008572}
+  html={https://iclr.cc/virtual/2026/poster/10008572},
+  google_scholar_id={UebtZRa9Y70C}
 }
 
 @inproceedings{wu2026alignment,
+  sort_date={2026-04-20},
   title={Alignment-Enhanced Integration of Connectivity and Spectral Sparsity in Dynamic Sparse Training of LLM},
-  author={Wu, Wenjing and Zhang, Yingtao and Zhao, Jialin and Cannistraci^, Carlo Vittorio},
+  author={Wu, Wenjing and Zhang, Yingtao and Zhao, Jialin and Cannistraci, Carlo Vittorio},
   booktitle={The Fourteenth International Conference on Learning Representations},
   year={2026},
   abbr={ICLR'26},
   pdf={https://openreview.net/pdf?id=jZplmg7Ad9},
   abstract={With the rapid development of large language models (LLMs), identifying efficient strategies for training such large-scale systems has become increasingly critical. Although LLMs have achieved remarkable success across diverse applications, the necessity of maintaining full dense matrices during pre-training has been questioned, giving rise to parameter-efficient sparse pre-training methods which retains parameter-efficiency in both training and inference. These methods can be further divided into connectivity sparse training and spectral sparse training, with dynamic connectivity sparse training and low-rank factorization emerging as representative approaches for the two branches. However, a unified framework that effectively combines the strengths of both has yet to be established. In this work, we observe that the cancellation effect between the sparse and low-rank branches may limit the expressivity of the model, manifesting as output conflicts when the two components are combined. To address this issue, we first quantify the cancellation effect using the overlap cancellation ratio (OCR) and then propose a novel scheme that integrates dynamic sparse training with low-rank training, introducing a simple yet effective alignment loss to mitigate the disagreement between the two branches and promote better collaboration. We validate this scheme by combining a representative dynamic sparse training method, CHTs, with low-rank training, resulting in a new parameter-efficient training approach termed CHTsL. The method is evaluated on LLaMA60M and LLaMA130M using the OpenWebText and C4 datasets, where only 10%, 20%, and 30% of the parameters are preserved compared to dense training. Experimental results demonstrate that our proposed scheme effectively alleviates the cancellation effect, especially in the Q and K matrices of the attention layers, and improves training stability and performance compared to the naive combination of sparse and low-rank components. Additionally, the new scheme enables CHTsL to consistently outperform other parameter-efficient sparse training methods under the same parameter budget, achieving performance closest to that of dense training.},
-  html={https://iclr.cc/virtual/2026/poster/10007866}
+  html={https://iclr.cc/virtual/2026/poster/10007866},
+  google_scholar_id={roLk4NBRz8UC},
+  pages={148645--148677}
 }
 
 @article{zhao2025bd,
   title={Accelerating Attention with Basis Decomposition},
-  author={Zhao^, Jialin},
-  journal={Under review},
-  year={2025},
+  author={Zhao, Jialin},
+  journal={arXiv preprint arXiv:2510.01718},
+  year={2026},
   abbr={Preprint},
   pdf={https://arxiv.org/pdf/2510.01718},
   code={https://github.com/abcbdf/basis-decomposition-official},
   abstract={Attention is a core operation in large language models (LLMs) and vision-language models (VLMs). We present BD Attention (BDA), the first lossless algorithmic reformulation of attention. BDA is enabled by a simple matrix identity from Basis Decomposition (BD), which restructures multi-head projections into a compact form while preserving exact outputs. Unlike I/O-aware system optimizations such as FlashAttention, BDA provides a mathematically guaranteed acceleration that is architecture-agnostic. On DeepSeek-V2-Lite (16B, FP16), BDA requires only 4s of offline preparation with no retraining required and, on modern GPUs, achieves 32% faster key/value projections and 25% smaller weights, while increasing end-to-end perplexity (PPL) by just 0.02% (FP16) or 0.0004% (FP32)—a negligible effect on model performance. These results position BDA as the first theoretically exact method for lossless attention acceleration that is complementary to existing engineering-level optimizations. Our code is available at https://github.com/abcbdf/basis-decomposition-official},
-  selected={true}
+  selected={true},
+  google_scholar_id={LkGwnXOMwfcC},
+  sort_date={2026-06-26},
+  html={https://arxiv.org/abs/2510.01718}
 }
 
 @inproceedings{
 zhao2025pivoting,
 title={Pivoting Factorization: A Compact Meta Low-Rank Representation of Sparsity for Efficient Inference in Large Language Models},
-author={Zhao^, Jialin and Zhang, Yingtao and Cannistraci^, Carlo Vittorio},
+author={Zhao, Jialin and Zhang, Yingtao and Cannistraci, Carlo Vittorio},
 abbr={ICML'25},
 booktitle={Forty-second International Conference on Machine Learning},
 year={2025},
@@ -47,13 +69,15 @@ selected={true},
 pdf={https://arxiv.org/pdf/2501.19090},
 code={https://github.com/biomedical-cybernetics/pivoting-factorization},
 abstract={The rapid growth of Large Language Models has driven demand for effective model compression techniques to reduce memory and computation costs. Low-rank pruning has gained attention for its GPU compatibility across all densities. However, low-rank pruning struggles to match the performance of semi-structured pruning, often doubling perplexity at similar densities. In this paper, we propose Pivoting Factorization (PIFA), a novel lossless meta low-rank representation that unsupervisedly learns a compact form of any low-rank representation, effectively eliminating redundant information. PIFA identifies pivot rows (linearly independent rows) and expresses non-pivot rows as linear combinations, achieving 24.2% additional memory savings and 24.6% faster inference over low-rank layers at rank = 50% of dimension. To mitigate the performance degradation caused by low-rank pruning, we introduce a novel, retraining-free reconstruction method that minimizes error accumulation (M). MPIFA, combining M and PIFA into an end-to-end framework, significantly outperforms existing low-rank pruning methods, and achieves performance comparable to semi-structured pruning, while surpassing it in GPU efficiency and compatibility. Our code is available at https://github.com/biomedical-cybernetics/pivoting-factorization.},
-html={https://icml.cc/virtual/2025/poster/46433}
+html={https://icml.cc/virtual/2025/poster/46433},
+  google_scholar_id={Y0pCki6q_DkC},
+  sort_date={2025-01-31}
 }
 
 @inproceedings{
 zhao2025sparse,
 title={Sparse Spectral Training and Inference on Euclidean and Hyperbolic Neural Networks},
-author={Zhao^, Jialin and Zhang, Yingtao and Li, Xinghang and Liu, Huaping and Cannistraci^, Carlo Vittorio},
+author={Zhao, Jialin and Zhang, Yingtao and Li, Xinghang and Liu, Huaping and Cannistraci, Carlo Vittorio},
 abbr={ICML'25},
 booktitle={Forty-second International Conference on Machine Learning},
 year={2025},
@@ -61,21 +85,30 @@ selected={true},
 pdf={https://arxiv.org/pdf/2405.15481},
 code={https://github.com/biomedical-cybernetics/sparse-spectral-training},
 abstract={The growing demands on GPU memory posed by the increasing number of neural network parameters call for training approaches that are more memory-efficient. Previous memory reduction training techniques, such as Low-Rank Adaptation (LoRA) and ReLoRA, face challenges, with LoRA being constrained by its low-rank structure, particularly during intensive tasks like pre-training, and ReLoRA suffering from saddle point issues. In this paper, we propose Sparse Spectral Training (SST) to optimize memory usage for pre-training. SST updates all singular values and selectively updates singular vectors through a multinomial sampling method weighted by the magnitude of the singular values. Furthermore, SST employs singular value decomposition to initialize and periodically reinitialize low-rank parameters, reducing distortion relative to full-rank training compared to other low-rank methods. Through comprehensive testing on both Euclidean and hyperbolic neural networks across various tasks, SST demonstrates its ability to outperform existing memory reduction training methods and is comparable to full-rank training in various cases. On LLaMA-1.3B, with only 18.7% of the parameters trainable compared to full-rank training (using a rank equivalent to 6% of the embedding dimension), SST reduces the perplexity gap between other low-rank methods and full-rank training by 97.4%. This result highlights SST as an effective parameter-efficient technique for model pre-training.},
-html={https://icml.cc/virtual/2025/poster/45482}
+html={https://icml.cc/virtual/2025/poster/45482},
+  google_scholar_id={UeHWp8X0CEIC},
+  sort_date={2024-05-24}
 }
 
 @article{zhao2025adaptive,
   title={Adaptive Cannistraci-Hebb Network Automata Modelling of Complex Networks for Path-based Link Prediction},
-  author={Zhao, Jialin and Muscoloni, Alessandro and Michieli, Umberto and Zhang, Yingtao and Cannistraci^, Carlo Vittorio},
+  author={Zhao, Jialin and Muscoloni, Alessandro and Michieli, Umberto and Zhang, Yingtao and Cannistraci, Carlo Vittorio},
   journal={Advances in neural information processing systems},
   year={2025},
   abbr={NeurIPS'25},
-  selected={true}
+  selected={true},
+  google_scholar_id={Se3iqnhoufwC},
+  sort_date={2026-04-23},
+  volume={38},
+  pages={40253--40288},
+  html={https://proceedings.neurips.cc/paper_files/paper/2025/hash/396c99af13c9a2e867172bea3e6b6d42-Abstract-Conference.html},
+  pdf={https://proceedings.neurips.cc/paper_files/paper/2025/file/396c99af13c9a2e867172bea3e6b6d42-Paper-Conference.pdf},
+  code={https://github.com/biomedical-cybernetics/CannistraciHebbnetwork_automata}
 }
 
 @article{zhao2021adaptive,
-  title={Adaptive Cannistraci-Hebb Network Automata Modelling of Complex Networks for Path-based Link Prediction},
-  author={Zhao, Jialin and Dong, Yuxiao and Ding, Ming and Kharlamov, Evgeny and Tang^, Jie},
+  title={Adaptive Diffusion in Graph Neural Networks},
+  author={Zhao, Jialin and Dong, Yuxiao and Ding, Ming and Kharlamov, Evgeny and Tang, Jie},
   journal={Advances in neural information processing systems},
   volume={34},
   pages={23321--23333},
@@ -88,21 +121,30 @@ html={https://icml.cc/virtual/2025/poster/45482}
   abstract={The success of graph neural networks (GNNs) largely relies on the process of aggregating information from neighbors defined by the input graph structures. Notably, message passing based GNNs, e.g., graph convolutional networks, leverage the immediate neighbors of each node during the aggregation process, and recently, graph diffusion convolution (GDC) is proposed to expand the propagation neighborhood by leveraging generalized graph diffusion. However, the neighborhood size in GDC is manually tuned for each graph by conducting grid search over the validation set, making its generalization practically limited. To address this issue, we propose the adaptive diffusion convolution (ADC) strategy to automatically learn the optimal neighborhood size from the data. Furthermore, we break the conventional assumption that all GNN layers and feature channels (dimensions) should use the same neighborhood for propagation. We design strategies to enable ADC to learn a dedicated propagation neighborhood for each GNN layer and each feature channel, making the GNN architecture fully coupled with graph structures---the unique property that differs GNNs from traditional neural networks. By directly plugging ADC into existing GNNs, we observe consistent and significant outperformance over both GDC and their vanilla versions across various datasets, demonstrating the improved model capacity brought by automatically learning unique neighborhood size per layer and per channel in GNNs.},
   html={https://proceedings.neurips.cc/paper/2021/hash/c42af2fa7356818e0389593714f59b52-Abstract.html},
   video={https://www.youtube.com/watch?v=K2p_Zd6jOPw},
-  selected={true}
+  selected={true},
+  sort_date={2021-12-06}
 }
 
 @article{zhangchts,
+  sort_date={2026-04-23},
   title={Brain network science modelling of sparse neural networks enables Transformers and LLMs to perform as fully connected},
-  author={Zhang, Yingtao and Cerretti, Diego and Zhao, Jialin and Wu, Wenjing and Liao, Ziheng and Michieli, Umberto and Cannistraci^, Carlo Vittorio},
+  author={Zhang, Yingtao and Cerretti, Diego and Zhao, Jialin and Wu, Wenjing and Liao, Ziheng and Michieli, Umberto and Cannistraci, Carlo Vittorio},
   journal={Advances in neural information processing systems},
   year={2025},
-  abbr={NeurIPS'25}
+  abbr={NeurIPS'25},
+  google_scholar_id={Tyk-4Ss8FVUC},
+  volume={38},
+  pages={48241--48277},
+  html={https://proceedings.neurips.cc/paper_files/paper/2025/hash/44f9b7b8a39e67eca18600ec6d2c303c-Abstract-Conference.html},
+  pdf={https://proceedings.neurips.cc/paper_files/paper/2025/file/44f9b7b8a39e67eca18600ec6d2c303c-Paper-Conference.pdf},
+  code={https://github.com/biomedical-cybernetics/Cannistraci-Hebb-Training-Soft-Rule-}
 }
 
 
 @inproceedings{zhangplug,
+  sort_date={2024},
   title={Plug-and-Play: An Efficient Post-training Pruning Method for Large Language Models},
-  author={Zhang^, Yingtao and Bai, Haoli and Lin, Haokun and Zhao, Jialin and Hou, Lu and Cannistraci^, Carlo Vittorio},
+  author={Zhang, Yingtao and Bai, Haoli and Lin, Haokun and Zhao, Jialin and Hou, Lu and Cannistraci, Carlo Vittorio},
   booktitle={The Twelfth International Conference on Learning Representations},
   abbr={ICLR'24},
   year={2024},
@@ -113,14 +155,63 @@ html={https://icml.cc/virtual/2025/poster/45482}
 }
 
 @inproceedings{zhang2024epitopological,
+  sort_date={2024},
   title={Epitopological learning and Cannistraci-Hebb network shape intelligence brain-Inspired theory for ultra-sparse advantage in deep learning},
-  author={Zhang, Yingtao and Zhao, Jialin and Wu, Wenjing and Muscoloni, Alessandro and Cannistraci^, Carlo Vittorio},
+  author={Zhang, Yingtao and Zhao, Jialin and Wu, Wenjing and Muscoloni, Alessandro and Cannistraci, Carlo Vittorio},
   booktitle={The Twelfth International Conference on Learning Representations},
   year={2024},
   abbr={ICLR'24},
-  google_scholar_id={d1gkVwhDpl0C},
+  google_scholar_id={WF5omc3nYNoC},
   pdf={https://openreview.net/pdf?id=iayEcORsGd},
   abstract={Sparse training (ST) aims to ameliorate deep learning by replacing fully connected artificial neural networks (ANNs) with sparse or ultra-sparse ones, such as brain networks are, therefore it might benefit to borrow brain-inspired learning paradigms from complex network intelligence theory. Here, we launch the ultra-sparse advantage challenge, whose goal is to offer evidence on the extent to which ultra-sparse (around 1% connection retained) topologies can achieve any leaning advantage against fully connected. Epitopological learning is a field of network science and complex network intelligence that studies how to implement learning on complex networks by changing the shape of their connectivity structure (epitopological plasticity). One way to implement Epitopological (epi- means new) Learning is via link prediction: predicting the likelihood of non-observed links to appear in the network. Cannistraci-Hebb learning theory inspired the CH3-L3 network automata rule for link prediction which is effective for general-purpose link prediction. Here, starting from CH3-L3 we propose Epitopological Sparse Meta-deep Learning (ESML) to apply Epitopological Learning to sparse training. In empirical experiments, we find that ESML learns ANNs with ultra-sparse hyperbolic (epi-)topology in which emerges a community layer organization that is meta-deep (meaning that each layer also has an internal depth due to power-law node hierarchy). Furthermore, we discover that ESML can in many cases automatically sparse the neurons during training (arriving even to 30% neurons left in hidden layers), this process of node dynamic removal is called percolation. Starting from this network science evidence, we design Cannistraci-Hebb training (CHT), a 4-step training methodology that puts ESML at its heart. We conduct experiments on 7 datasets and 5 network structures comparing CHT to dynamic sparse training SOTA algorithms and the fully connected counterparts. The results indicate that, with a mere 1% of links retained during training, CHT surpasses fully connected networks on VGG16, GoogLeNet, ResNet50, and ResNet152. This key finding is an evidence for ultra-sparse advantage and signs a milestone in deep learning. CHT acts akin to a gradient-free oracle that adopts CH3-L3-based epitopological learning to guide the placement of new links in the ultra-sparse network topology to facilitate sparse-weight gradient learning, and this in turn reduces the convergence time of ultra-sparse training. Finally, CHT offers the first examples of parsimony dynamic sparse training because, in many datasets, it can retain network performance by percolating and significantly reducing the node network size. Our code is available at: https://github.com/biomedical-cybernetics/Cannistraci-Hebb-training},
   code={https://github.com/biomedical-cybernetics/Cannistraci-Hebb-training}
 }
 
+@article{wu2025networkshape,
+  sort_date={2025-06-04},
+  title={Network Shape Automata: A Brain Network Inspired Collaborative Filter for Link Prediction in Bipartite Complex Networks and Recommendation Systems},
+  author={Wu, Wenjing and Zhang, Yingtao and Zhao, Jialin and Cannistraci, Carlo Vittorio},
+  journal={Preprint},
+  year={2025},
+  abbr={Preprint},
+  google_scholar_id={eQOLeE2rZwMC},
+  html={https://openreview.net/forum?id=Bs7VVm6rjC},
+  pdf={https://openreview.net/pdf?id=Bs7VVm6rjC}
+}
+
+@article{zhao2025networkautomata,
+  sort_date={2025-05-28},
+  title={Adaptive Network Automata Modelling of Complex Networks for Link Prediction},
+  author={Zhao, Jialin and Muscoloni, Alessandro and Michieli, Umberto and Zhang, Yingtao and Cannistraci, Carlo Vittorio},
+  journal={Preprints.org},
+  year={2025},
+  abbr={Preprint},
+  google_scholar_id={YsMSGLbcyi4C},
+  pdf={https://www.preprints.org/frontend/manuscript/872cf73493e9d38d018982e24abc5145/download_pub},
+  note={Preprint version of the NeurIPS 2025 paper listed above.}
+}
+
+@article{wu2025geometric,
+  sort_date={2025-02-11},
+  title={A Generalized Geometric Theory of Centroid Discriminant Analysis for Linear Classification of Multi-Dimensional Data},
+  author={Wu, Yue and Zhao, Jialin and Cannistraci, Carlo Vittorio},
+  journal={Preprints},
+  year={2025},
+  abbr={Preprint},
+  google_scholar_id={W7OEmFMy1HYC},
+  pdf={https://www.preprints.org/frontend/manuscript/1286d2c537f143adfa5beae367126135/download_pub},
+  note={Preprint version of the ICLR 2026 paper listed above.}
+}
+
+@article{zhao2021heatkernel,
+  title={Generalizing Graph Convolutional Networks via Heat Kernel},
+  author={Zhao, Jialin and Dong, Yuxiao and Tang, Jie and Ding, Ming and Wang, Kuansan},
+  journal={Preprint},
+  year={2021},
+  abbr={Preprint},
+  sort_date={2021-05},
+  google_scholar_id={hqOjcs7Dif8C},
+  html={https://openreview.net/forum?id=yBJihVXahXc},
+  pdf={https://openreview.net/pdf?id=yBJihVXahXc},
+  selected={true}
+}

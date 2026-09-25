@@ -1,3 +1,9 @@
 <div class="publications">
+  {% comment %}
+    Select first-author papers, plus the explicitly featured DeepSeek report.
+    sort_date follows publication dates (YYYY-MM[-DD]), using the latest arXiv
+    revision for Basis Decomposition. Conference years retain their official
+    values. Superseded preprints are not selected.
+  {% endcomment %}
   {% bibliography --group_by none --query @*[selected=true]* %}
 </div>
